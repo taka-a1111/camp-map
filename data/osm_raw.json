@@ -1,5 +1,5 @@
 {
- "timestamp_osm_base": "2026-09-30T14:36:56Z",
+ "timestamp_osm_base": "2026-12-02T15:12:31Z",
  "elements": [
   {
    "osm": "node/939880987",
@@ -1077,6 +1077,8 @@
    "lon": 138.348547,
    "tags": {
     "name": "青年小屋テントサイト",
+    "name:en": "Seinen Hut Campsite",
+    "name:ja-Hira": "せいねんごやてんとさいと",
     "tourism": "camp_site"
    }
   },
@@ -1404,6 +1406,66 @@
    }
   },
   {
+   "osm": "node/13954931096",
+   "pref": "長野県",
+   "lat": 36.134715,
+   "lon": 138.037339,
+   "tags": {
+    "capacity:caravans": "11",
+    "capacity:tents": "25",
+    "caravans": "yes",
+    "name": "高ボッチ高原キャンプエリア",
+    "name:en": "Takabocchi Plateau Campground",
+    "tents": "yes",
+    "tourism": "camp_site",
+    "website": "https://tokimeguri.jp/guide/takabotchicamp/"
+   }
+  },
+  {
+   "osm": "node/14202153270",
+   "pref": "長野県",
+   "lat": 35.964267,
+   "lon": 138.467456,
+   "tags": {
+    "access": "customers",
+    "addr:postcode": "384-1305",
+    "cabins": "no",
+    "camp_site": "serviced",
+    "caravans": "yes",
+    "charge": "1,000JPY~",
+    "check_date": "2026-09-21",
+    "description": "チェックイン9:00〜16:30、チェックアウト9:00〜12:00。10〜4月上旬不定休あり。",
+    "dog": "yes",
+    "drinking_water": "yes",
+    "fax": "+81 26-7983-422",
+    "fee": "yes",
+    "group_only": "no",
+    "name": "滝沢牧場",
+    "name:en": "Takizawa Farm",
+    "nudism": "no",
+    "openfire": "yes",
+    "operator": "滝沢牧場",
+    "phone": "+81 26-7982-222",
+    "reservation": "no",
+    "sanitary_dump_station": "yes",
+    "shower": "yes",
+    "static_caravans": "no",
+    "tents": "yes",
+    "toilets": "yes",
+    "tourism": "camp_site",
+    "website": "http://www.takizawa-bokujo.jp/lodging"
+   }
+  },
+  {
+   "osm": "node/14257174964",
+   "pref": "長野県",
+   "lat": 36.052908,
+   "lon": 138.361224,
+   "tags": {
+    "tourism": "camp_site"
+   }
+  },
+  {
    "osm": "way/182855517",
    "pref": "長野県",
    "lat": 36.547669,
@@ -1605,7 +1667,9 @@
    "lat": 36.238534,
    "lon": 138.606618,
    "tags": {
-    "name": "内山牧場キャンプ場",
+    "check_date": "2026-06-22",
+    "name": "荒船パノラマキャンプフィールド",
+    "name:en": "Arafune Panorama Campfield",
     "tourism": "camp_site"
    }
   },
@@ -2582,40 +2646,6 @@
    }
   },
   {
-   "osm": "node/12812338507",
-   "pref": "静岡県",
-   "lat": 35.338343,
-   "lon": 138.55795,
-   "tags": {
-    "contact:phone": "+81 544 54 1543",
-    "contact:website:ja": "https://tenshinomori.net/",
-    "name": "天子の森オートキャンプ場",
-    "name:en": "Tenshi-no-mori car campsite",
-    "name:ja-Latn": "Tenshi-no-mori Ōtokyanpu-jō",
-    "tourism": "camp_site"
-   }
-  },
-  {
-   "osm": "node/12812594526",
-   "pref": "静岡県",
-   "lat": 35.392405,
-   "lon": 138.565151,
-   "tags": {
-    "addr:city": "富士宮市",
-    "addr:country": "JP",
-    "addr:housenumber": "624-7",
-    "addr:place": "麓",
-    "addr:postcode": "418-0109",
-    "addr:province": "静岡県",
-    "contact:phone": "+81 544 21 3955",
-    "contact:website:ja": "https://sorairo-camp.jp/",
-    "name": "朝霧Camp Base そらいろ",
-    "name:en": "Asagiri Camp Base Sorairo",
-    "note": "position estimates",
-    "tourism": "camp_site"
-   }
-  },
-  {
    "osm": "node/13232036711",
    "pref": "静岡県",
    "lat": 35.195309,
@@ -2655,6 +2685,27 @@
    }
   },
   {
+   "osm": "node/14273563389",
+   "pref": "静岡県",
+   "lat": 34.97444,
+   "lon": 138.854271,
+   "tags": {
+    "name": "だるま山高原キャンプ場",
+    "name:ko": "다루야마 고원 캠프장",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "osm": "node/14356268408",
+   "pref": "静岡県",
+   "lat": 34.751339,
+   "lon": 138.775335,
+   "tags": {
+    "name": "伊豆松崎 あそび島",
+    "tourism": "camp_site"
+   }
+  },
+  {
    "osm": "way/80678508",
    "pref": "静岡県",
    "lat": 35.05566,
@@ -2670,6 +2721,7 @@
    "lat": 35.039904,
    "lon": 139.171524,
    "tags": {
+    "name": "アイランド トレーラーヴィラ",
     "tourism": "camp_site"
    }
   },
@@ -2746,7 +2798,7 @@
   {
    "osm": "way/640260125",
    "pref": "静岡県",
-   "lat": 35.39859,
+   "lat": 35.398485,
    "lon": 138.564672,
    "tags": {
     "addr:city": "富士宮市",
@@ -2758,6 +2810,7 @@
     "contact:phone": "+81 544 52 2112",
     "contact:website:en": "https://fumotoppara.net/en/",
     "contact:website:ja": "https://fumotoppara.net/",
+    "ele": "830",
     "name": "ふもとっぱらキャンプ場",
     "name:en": "Fumotoppara Camp Site",
     "tourism": "camp_site"
@@ -2923,6 +2976,48 @@
     "name:ja": "炭屋ベース キャンプ場",
     "tents": "yes",
     "tourism": "camp_site"
+   }
+  },
+  {
+   "osm": "way/1585596136",
+   "pref": "静岡県",
+   "lat": 35.336967,
+   "lon": 138.559376,
+   "tags": {
+    "addr:city": "富士宮市",
+    "addr:country": "JP",
+    "addr:housenumber": "631",
+    "addr:place": "佐折",
+    "addr:postcode": "418-0107",
+    "addr:province": "静岡県",
+    "contact:phone": "+81 544 54 1543",
+    "description": "レンタルあります。",
+    "name": "天子の森オートキャンプ場",
+    "name:en": "Tenshi-no-mori car campsite",
+    "name:ja-Latn": "Tenshi-no-mori ōtokyanpu-jō",
+    "tourism": "camp_site",
+    "website": "https://tenshinomori.net/"
+   }
+  },
+  {
+   "osm": "way/1585912068",
+   "pref": "静岡県",
+   "lat": 35.394258,
+   "lon": 138.565271,
+   "tags": {
+    "addr:city": "富士宮市",
+    "addr:country": "JP",
+    "addr:housenumber": "624-7",
+    "addr:place": "麓",
+    "addr:postcode": "418-0109",
+    "addr:province": "静岡県",
+    "contact:phone": "+81 544 21 3955",
+    "contact:website:ja": "https://sorairo-camp.jp/",
+    "name": "朝霧Camp Base そらいろ",
+    "name:en": "Asagiri Camp Base Sorairo",
+    "note": "position estimates",
+    "tourism": "camp_site",
+    "website": "https://sorairo-camp.jp/"
    }
   },
   {
@@ -3153,6 +3248,15 @@
    "pref": "三重県",
    "lat": 34.575256,
    "lon": 136.653356,
+   "tags": {
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "osm": "way/1565685967",
+   "pref": "三重県",
+   "lat": 34.599757,
+   "lon": 136.567836,
    "tags": {
     "tourism": "camp_site"
    }
