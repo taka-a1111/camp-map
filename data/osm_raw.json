@@ -1,5 +1,5 @@
 {
- "timestamp_osm_base": "2026-12-02T15:12:31Z",
+ "timestamp_osm_base": "2027-01-01T23:40:36Z",
  "elements": [
   {
    "osm": "node/939880987",
@@ -2485,11 +2485,11 @@
    "lat": 34.951402,
    "lon": 138.940545,
    "tags": {
-    "addr:housenumber": "1052-1",
-    "addr:postcode": "4102415",
-    "addr:street": "修善寺天城湯ヶ島線",
+    "addr:block_number": "1052",
+    "addr:housenumber": "1",
+    "addr:postcode": "410-2415",
     "name": "ベアードブルワリーガーデン",
-    "phone": "0558-73-1225",
+    "phone": "+81-558-73-1225",
     "tourism": "camp_site",
     "website": "https://camp.bairdbeer.com/"
    }
@@ -2702,6 +2702,27 @@
    "lon": 138.775335,
    "tags": {
     "name": "伊豆松崎 あそび島",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "osm": "node/14527376370",
+   "pref": "静岡県",
+   "lat": 34.681989,
+   "lon": 137.586783,
+   "tags": {
+    "addr:block_number": "3288",
+    "addr:city": "湖西市",
+    "addr:housenumber": "201",
+    "addr:neighbourhood": "新居町新居",
+    "addr:postcode": "431-0302",
+    "addr:province": "静岡県",
+    "camp_site": "deluxe",
+    "caravans": "yes",
+    "name": "浜名湖パークビレッジキャンプ場",
+    "operator": "浜名湖パークビレッジ",
+    "static_caravans": "no",
+    "tents": "yes",
     "tourism": "camp_site"
    }
   },
@@ -3123,6 +3144,17 @@
    "tags": {
     "name": "オフロードランドMio",
     "survey:date": "2022-10-10",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "osm": "node/14482409901",
+   "pref": "三重県",
+   "lat": 34.336267,
+   "lon": 136.873757,
+   "tags": {
+    "check_date": "2026-12-12",
+    "name": "RVパーク COZY FIELD 国府白浜",
     "tourism": "camp_site"
    }
   },
